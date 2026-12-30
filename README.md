@@ -69,3 +69,5 @@ Each skill file explains exactly what to give it and what you get back. If somet
 This pack is a commercial product. See LICENSE.txt. One purchase covers one marketer and that marketer's own business. Do not share, resell, or repost the files.
 
 Copyright (c) 2026 Aryanmouli Cherupalli. All rights reserved.
+
+A Claude skill by Aryanmouli Cherupalli.
